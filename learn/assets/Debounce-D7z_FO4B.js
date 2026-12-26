@@ -1,0 +1,2 @@
+function e(e){return new Promise(t=>setTimeout(t,e))}var t=[],n=function(e,t){let n;return function(...r){clearTimeout(n),n=setTimeout(()=>e.apply(this,r),t)}}(e=>t.push(e),100);n(`a`),n(`b`),await e(150),n(`c`),await e(150),console.log(`Input`),console.log([`a`,`b`,`wait`,`c`]),console.log(`Output`),console.log(t);
+//# sourceMappingURL=Debounce-D7z_FO4B.js.map

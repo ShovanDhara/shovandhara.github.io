@@ -1,0 +1,2 @@
+var e=new Map,t=1;function n(n,r){let i=t++,a=setTimeout(()=>{n(),e.delete(i)},r);return e.set(i,a),i}var r=[];n(()=>r.push(`kept`),20),function(t){let n=e.get(t);n!==void 0&&(clearTimeout(n),e.delete(t))}(n(()=>r.push(`should not run`),20)),await new Promise(e=>setTimeout(e,40)),function(){for(let t of e.values())clearTimeout(t);e.clear()}(),console.log(`Input`),console.log([`run kept after 20ms`,`cancel the second timer`]),console.log(`Output`),console.log({ran:r,pending:e.size});
+//# sourceMappingURL=Custom-SetTimeout-CDJju8KA.js.map

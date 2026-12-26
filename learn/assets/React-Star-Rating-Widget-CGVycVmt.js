@@ -1,0 +1,2 @@
+import{n as e,t}from"./jsx-runtime-DR-AhB23.js";var n=e(),r=t();function i(){let[e,t]=n.useState(0),[i,a]=n.useState(0),o=i||e;return r.jsxs(`section`,{children:[[1,2,3,4,5].map(e=>r.jsx(`button`,{type:`button`,onClick:()=>t(e),onMouseEnter:()=>a(e),onMouseLeave:()=>a(0),children:e<=o?`★`:`☆`},e)),r.jsxs(`p`,{children:[`Rating: `,e]})]})}export{i as StarRating};
+//# sourceMappingURL=React-Star-Rating-Widget-CGVycVmt.js.map

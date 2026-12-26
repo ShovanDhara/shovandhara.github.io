@@ -1,0 +1,2 @@
+var e=function(e){let t=new Map;return function(...n){let r=JSON.stringify(n);if(t.has(r))return t.get(r);let i=e.apply(this,n);return t.set(r,i),i}}((e,t)=>e+t);console.log(`Input`),console.log([[1,2],[1,2],[2,3]]),console.log(`Output`),console.log([e(1,2),e(1,2),e(2,3)]);
+//# sourceMappingURL=Memoize-BZbFZjD2.js.map

@@ -1,0 +1,2 @@
+var e=class e{constructor(e){this.state=`pending`,this.value=void 0,this.handlers=[],e(e=>{this.state===`pending`&&(this.state=`fulfilled`,this.value=e,this.handlers.forEach(e=>e()))})}then(t){return new e(e=>{let n=()=>queueMicrotask(()=>e(t(this.value)));this.state===`fulfilled`?n():this.handlers.push(n)})}},t;new e(e=>e(2)).then(e=>e*3).then(e=>{t=e}),await new Promise(e=>setTimeout(e,0)),console.log(`Input`),console.log({start:2,next:`multiply by 3`}),console.log(`Output`),console.log(t);
+//# sourceMappingURL=Implement-Promise-From-Scratch-CHU4uQyL.js.map

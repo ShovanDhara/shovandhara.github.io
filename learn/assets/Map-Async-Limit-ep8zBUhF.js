@@ -1,0 +1,2 @@
+var e=[1,2,3,4],t=await async function(e,t,n){let r=Array.from({length:e.length}),i=0,a=Array.from({length:Math.min(n,e.length)},async function(){for(;i<e.length;){let n=i++;r[n]=await t(e[n],n)}});return await Promise.all(a),r}(e,async e=>e*2,2);console.log(`Input`),console.log({items:e,limit:2}),console.log(`Output`),console.log(t);
+//# sourceMappingURL=Map-Async-Limit-ep8zBUhF.js.map

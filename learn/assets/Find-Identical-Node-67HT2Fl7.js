@@ -1,0 +1,2 @@
+var e=`<ul><li>a</li><li>b</li></ul>`,t=document.createElement(`div`),n=document.createElement(`div`);t.innerHTML=e,n.innerHTML=e;var r=t.querySelectorAll(`li`)[1],i=function(e,t,n){let r=[],i=n;for(;i&&i!==e;){let e=i.parentElement;r.push([...e.children].indexOf(i)),i=e}let a=t;for(let e=r.length-1;e>=0;e--)a=a.children[r[e]];return a}(t,n,r);console.log(`Input`),console.log({html:e,nodeInA:r.textContent}),console.log(`Output`),console.log(i.textContent);
+//# sourceMappingURL=Find-Identical-Node-67HT2Fl7.js.map

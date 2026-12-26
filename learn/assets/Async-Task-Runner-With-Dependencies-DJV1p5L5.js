@@ -1,0 +1,2 @@
+console.log(`Input`),console.log({A:[],B:[],C:[`A`,`B`]}),console.log(`Output`),console.log(await async function(e){let t=new Map,n=[];async function r(i){if(t.has(i))return t.get(i);let a=e[i];await Promise.all(a.deps.map(r)),n.push(i);let o=a.run();return t.set(i,o),o}return await Promise.all(Object.keys(e).map(r)),n}({A:{deps:[],run:()=>`A`},B:{deps:[],run:()=>`B`},C:{deps:[`A`,`B`],run:()=>`C`}}));
+//# sourceMappingURL=Async-Task-Runner-With-Dependencies-DJV1p5L5.js.map

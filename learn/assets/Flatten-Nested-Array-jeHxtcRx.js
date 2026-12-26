@@ -1,0 +1,2 @@
+function e(t){let n=[];for(let r of t)Array.isArray(r)?n.push(...e(r)):n.push(r);return n}var t=[1,[2,[3,4]],5];console.log(`Input`),console.log(t),console.log(`Output`),console.log(e(t));
+//# sourceMappingURL=Flatten-Nested-Array-jeHxtcRx.js.map

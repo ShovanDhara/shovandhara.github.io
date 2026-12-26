@@ -1,0 +1,2 @@
+function e(t){if(typeof t!=`object`||!t)return t;if(Array.isArray(t))return t.map(e);let n={};for(let r of Object.keys(t))n[r]=e(t[r]);return n}var t={user:{name:`Ada`},tags:[`js`]},n=e(t);n.user.name=`Lin`,n.tags.push(`ts`),console.log(`Input`),console.log(t),console.log(`Output`),console.log(n);
+//# sourceMappingURL=Deep-Clone-DY7PHhx6.js.map

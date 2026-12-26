@@ -1,0 +1,2 @@
+import{n as e,t}from"./jsx-runtime-DR-AhB23.js";var n=e(),r=t(),i=Array.from({length:12},(e,t)=>`Job ${t+1}`),a=4;function o(){let[e,t]=n.useState(a),o=i.slice(0,e);return r.jsxs(`section`,{children:[r.jsx(`ul`,{children:o.map(e=>r.jsx(`li`,{children:e},e))}),e<i.length?r.jsx(`button`,{type:`button`,onClick:()=>t(e=>e+a),children:`Load more`}):r.jsx(`p`,{children:`No more jobs.`})]})}export{o as JobBoard};
+//# sourceMappingURL=React-Infinite-Scroll-Job-Board-DncDdgT-.js.map

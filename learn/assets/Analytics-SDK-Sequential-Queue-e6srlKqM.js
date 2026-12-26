@@ -1,0 +1,2 @@
+function e(e){return new Promise(t=>setTimeout(t,e))}var t=[],n=new class{constructor(){this.queue=[],this.sending=!1}logEvent(e){this.queue.push(e),this.flush()}async flush(){if(!this.sending){for(this.sending=!0;this.queue.length;){let n=this.queue.shift();t.push(n),await e(20)}this.sending=!1}}},r=[`open`,`click`,`close`];for(let e of r)n.logEvent(e);await e(80),console.log(`Input`),console.log(r),console.log(`Output`),console.log(t);
+//# sourceMappingURL=Analytics-SDK-Sequential-Queue-e6srlKqM.js.map

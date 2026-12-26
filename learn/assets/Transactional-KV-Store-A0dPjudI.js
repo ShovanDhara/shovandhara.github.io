@@ -1,0 +1,2 @@
+var e=new class{constructor(){this.data=new Map,this.stack=[]}get(e){return this.data.get(e)}set(e,t){this.data.set(e,t)}begin(){this.stack.push(new Map(this.data))}commit(){this.stack.pop()}rollback(){this.data=this.stack.pop()}};e.set(`a`,1),e.begin(),e.set(`a`,2);var t=e.get(`a`);e.rollback(),console.log(`Input`),console.log([`set a=1`,`begin`,`set a=2`,`get a`,`rollback`,`get a`]),console.log(`Output`),console.log({during:t,afterRollback:e.get(`a`)});
+//# sourceMappingURL=Transactional-KV-Store-A0dPjudI.js.map

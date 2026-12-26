@@ -1,0 +1,2 @@
+var e=e=>e*2,t=e=>e+1;console.log(`Input`),console.log({value:3,compose:`addOne(double(x))`,pipe:`addOne(double(x))`}),console.log(`Output`),console.log({compose:function(...e){return t=>e.reduceRight((e,t)=>t(e),t)}(t,e)(3),pipe:function(...e){return t=>e.reduce((e,t)=>t(e),t)}(e,t)(3)});
+//# sourceMappingURL=Compose-Pipe-CdqKA2iN.js.map

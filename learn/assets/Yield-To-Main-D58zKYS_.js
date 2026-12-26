@@ -1,0 +1,2 @@
+function e(){return new Promise(e=>setTimeout(e,0))}var t=[`a`,`b`,`c`,`d`];console.log(`Input`),console.log(t),console.log(`Output`),console.log(await async function(t){let n=[];for(let r=0;r<t.length;r++)n.push(t[r]),(r+1)%2==0&&await e();return n}(t));
+//# sourceMappingURL=Yield-To-Main-D58zKYS_.js.map

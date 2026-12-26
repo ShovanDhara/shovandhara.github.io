@@ -1,0 +1,38 @@
+var e=`// Problem: Async memoize
+// Cache async results. If the same call is already running, reuse that promise.
+//
+// Example:
+//   const load = memoizeAsync(fetchUser);
+//   load(1); load(1); // fetchUser runs once
+
+function memoizeAsync(fn) {
+  const cache = new Map();
+
+  return function (...args) {
+    const key = JSON.stringify(args);
+    if (cache.has(key)) {
+      return cache.get(key);
+    }
+
+    const promise = fn(...args);
+    cache.set(key, promise);
+    return promise;
+  };
+}
+
+let fetches = 0;
+const loadUser = memoizeAsync(async (id) => {
+  fetches += 1;
+  return { id, name: 'Ada' };
+});
+
+console.log('Input');
+console.log([1, 1]);
+console.log('Output');
+console.log({
+  first: await loadUser(1),
+  second: await loadUser(1),
+  fetches,
+});
+`;export{e as default};
+//# sourceMappingURL=Async-Memoizer-Inflight-Dedupe-LeICVan-.js.map

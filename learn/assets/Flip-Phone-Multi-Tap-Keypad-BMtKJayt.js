@@ -1,0 +1,2 @@
+var e={2:`abc`,3:`def`,4:`ghi`,5:`jkl`,6:`mno`,7:`pqrs`,8:`tuv`,9:`wxyz`};function t(t){let n=``,r=null,i=0;for(let a of t){if(a===`pause`){r=null,i=0;continue}a===r?(i++,n=n.slice(0,-1)):(r=a,i=0);let t=e[a];n+=t[i%t.length]}return n}var n=[`2`,`2`,`pause`,`2`],r=[`4`,`4`,`4`];console.log(`Input`),console.log({first:n,second:r}),console.log(`Output`),console.log({first:t(n),second:t(r)});
+//# sourceMappingURL=Flip-Phone-Multi-Tap-Keypad-BMtKJayt.js.map

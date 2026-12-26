@@ -1,0 +1,2 @@
+function e(e,t){return()=>new Promise(n=>setTimeout(()=>n(e),t))}var t=[],n=function(){let e=0,t=0,n=new Map;return function(r,i){let a=e++;r().then(e=>{for(n.set(a,e);n.has(t);)i(n.get(t)),n.delete(t),t++})}}();n(e(`A`,40),e=>t.push(e)),n(e(`B`,10),e=>t.push(e)),await new Promise(e=>setTimeout(e,60)),console.log(`Input`),console.log([`A (slow)`,`B (fast)`]),console.log(`Output`),console.log(t);
+//# sourceMappingURL=Ordered-Async-Callback-Queue-CqKh1EEa.js.map

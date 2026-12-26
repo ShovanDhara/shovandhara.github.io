@@ -1,0 +1,2 @@
+var e=[],t=function(e,t){let n=0;return function(...r){let i=Date.now();i-n>=t&&(n=i,e.apply(this,r))}}(t=>e.push(t),100);t(1),t(2),t(3),console.log(`Input`),console.log([1,2,3]),console.log(`Output`),console.log(e);
+//# sourceMappingURL=Throttle-Ce1tlBZw.js.map

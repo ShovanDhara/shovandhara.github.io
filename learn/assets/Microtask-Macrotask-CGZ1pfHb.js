@@ -1,0 +1,2 @@
+var e=[];e.push(`1. sync`),Promise.resolve().then(()=>{e.push(`2. promise`)}),await new Promise(t=>{setTimeout(()=>{e.push(`3. timeout`),t()},0)}),console.log(`Input`),console.log([`sync log`,`promise log`,`timeout log`]),console.log(`Output`),console.log(e);
+//# sourceMappingURL=Microtask-Macrotask-CGZ1pfHb.js.map

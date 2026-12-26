@@ -1,0 +1,2 @@
+function e(t,n){if(t===n)return!0;if(typeof t!=`object`||typeof n!=`object`||t===null||n===null)return!1;let r=Object.keys(t),i=Object.keys(n);return r.length===i.length&&r.every(r=>e(t[r],n[r]))}var t=[{a:1,b:[2]},{a:1,b:[2]}],n=[{a:1},{a:2}];console.log(`Input`),console.log({same:t,different:n}),console.log(`Output`),console.log({same:e(t[0],t[1]),different:e(n[0],n[1])});
+//# sourceMappingURL=Deep-Equal-BOKGQMiv.js.map

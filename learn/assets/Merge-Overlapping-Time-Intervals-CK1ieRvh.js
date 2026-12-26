@@ -1,0 +1,2 @@
+var e=[[1,3],[2,6],[8,10]];console.log(`Input`),console.log(e),console.log(`Output`),console.log(function(e){let t=[...e].sort((e,t)=>e[0]-t[0]),n=[t[0]];for(let[e,r]of t.slice(1)){let t=n[n.length-1];e<=t[1]?t[1]=Math.max(t[1],r):n.push([e,r])}return n}(e));
+//# sourceMappingURL=Merge-Overlapping-Time-Intervals-CK1ieRvh.js.map

@@ -8,6 +8,7 @@ past each section.
 | --------- | --------------------------------------------------- | ------------------- |
 | `/`       | Current site — horizontal side-scroller, pixel art   | `index.html`        |
 | `/legacy` | The previous version, kept intact and still deployed | `legacy/index.html` |
+| `/learn`  | Frontend problem practice app                        | `learn/index.html`  |
 
 ## Layout
 
@@ -18,6 +19,7 @@ px-app.js         horizontal scrolling, parallax, checkpoints, the walker
 art/              pixel art: parallax layers, props, item sprites, build scenes
 tools-dealpha.py  one-off: turns generated sprites into real RGBA PNGs
 legacy/           the previous site, self-contained apart from the shared files below
+learn/            built frontend problem practice app
 resume.pdf        shared by both routes
 favicon*          shared by both routes
 ```
@@ -55,4 +57,4 @@ No build step. Serve the folder and open it:
 python3 -m http.server 8000
 ```
 
-Then visit `http://localhost:8000` and `http://localhost:8000/legacy/`.
+Then visit `http://localhost:8000`, `http://localhost:8000/legacy/`, and `http://localhost:8000/learn/`.

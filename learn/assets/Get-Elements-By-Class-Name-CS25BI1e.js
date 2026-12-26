@@ -1,0 +1,2 @@
+var e=`<p class="item">one</p><div><p class="item">two</p><p>skip</p></div>`,t=document.createElement(`div`);t.innerHTML=e,console.log(`Input`),console.log({html:e,className:`item`}),console.log(`Output`),console.log(function(e,t){let n=[];function r(e){e.classList.contains(t)&&n.push(e);for(let t of e.children)r(t)}return r(e),n}(t,`item`).map(e=>e.textContent));
+//# sourceMappingURL=Get-Elements-By-Class-Name-CS25BI1e.js.map

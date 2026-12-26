@@ -1,0 +1,2 @@
+function e(t){return t===null?`null`:typeof t==`string`?`"${t}"`:typeof t==`number`||typeof t==`boolean`?String(t):Array.isArray(t)?`[${t.map(e).join(`,`)}]`:`{${Object.entries(t).map(([t,n])=>`"${t}":${e(n)}`).join(`,`)}}`}var t={a:1,b:[!0,null,`hi`]};console.log(`Input`),console.log(t),console.log(`Output`),console.log(e(t));
+//# sourceMappingURL=JSON-Stringify-From-Scratch-CfQoM5Yd.js.map

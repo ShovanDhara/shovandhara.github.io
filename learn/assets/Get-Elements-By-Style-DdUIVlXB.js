@@ -1,0 +1,2 @@
+var e=`<p style="color: rgb(255, 0, 0)">red</p><p>plain</p>`,t=document.createElement(`div`);t.innerHTML=e,document.body.appendChild(t),console.log(`Input`),console.log({html:e,style:{color:`rgb(255, 0, 0)`}}),console.log(`Output`),console.log(function(e,t){let n=[];function r(e){let i=getComputedStyle(e);Object.entries(t).every(([e,t])=>i[e]===t)&&n.push(e);for(let t of e.children)r(t)}return r(e),n}(t,{color:`rgb(255, 0, 0)`}).map(e=>e.textContent)),t.remove();
+//# sourceMappingURL=Get-Elements-By-Style-DdUIVlXB.js.map

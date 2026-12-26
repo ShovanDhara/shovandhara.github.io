@@ -1,0 +1,2 @@
+var e=new class{constructor(){this.root={}}insert(e){let t=this.root;for(let n of e)t[n]??={},t=t[n];t.word=e}search(e){let t=this.root;for(let n of e){if(!t[n])return[];t=t[n]}return this.collect(t)}collect(e,t=[]){e.word&&t.push(e.word);for(let n of Object.values(e))typeof n==`object`&&this.collect(n,t);return t}},t=[`cat`,`car`,`dog`];for(let n of t)e.insert(n);console.log(`Input`),console.log({words:t,prefix:`ca`}),console.log(`Output`),console.log(e.search(`ca`));
+//# sourceMappingURL=Trie-Autocomplete-Engine-zjV_kqL-.js.map

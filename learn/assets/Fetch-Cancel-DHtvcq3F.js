@@ -1,0 +1,2 @@
+var e={url:`https://httpbin.org/delay/2`,cancel:!0},t=function(e){let t=new AbortController;return{promise:fetch(e,{signal:t.signal}),cancel:()=>t.abort()}}(e.url);t.cancel(),console.log(`Input`),console.log(e);try{await t.promise,console.log(`Output`),console.log(`finished`)}catch(e){console.log(`Output`),console.log(`cancelled ${e.name}`)}
+//# sourceMappingURL=Fetch-Cancel-DHtvcq3F.js.map

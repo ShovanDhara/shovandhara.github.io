@@ -1,0 +1,2 @@
+import{n as e,t}from"./jsx-runtime-DR-AhB23.js";var n=e(),r=t();function i(){let[e,t]=n.useState(0);return r.jsxs(`section`,{children:[r.jsxs(`p`,{children:[`Count: `,e]}),r.jsx(`button`,{type:`button`,onClick:function(){t(e=>e+1)},children:`Increment`})]})}export{i as Counter};
+//# sourceMappingURL=Counter-DYtBKHPH.js.map

@@ -1,0 +1,2 @@
+var e=[],t=function({maxSize:e,maxWait:t,processBatch:n}){let r=[],i;function a(){if(r.length===0)return;let e=r;r=[],clearTimeout(i),n(e)}return{push(n){r.push(n),r.length>=e?a():(clearTimeout(i),i=setTimeout(a,t))},flush:a}}({maxSize:3,maxWait:40,processBatch:t=>e.push(t)}),n=[1,2,3,4];for(let e of n)t.push(e);await new Promise(e=>setTimeout(e,60)),console.log(`Input`),console.log({items:n,maxSize:3,maxWait:40}),console.log(`Output`),console.log(e);
+//# sourceMappingURL=Async-Batcher-Size-And-Timeout-BiQri_95.js.map

@@ -1,0 +1,2 @@
+import{n as e,t}from"./jsx-runtime-DR-AhB23.js";var n=e(),r=t();function i(){let[e,t]=n.useState({x:40,y:40});return n.useEffect(()=>{function e(e){t({x:e.clientX,y:e.clientY})}return window.addEventListener(`mousemove`,e),()=>window.removeEventListener(`mousemove`,e)},[]),r.jsx(`div`,{style:{position:`fixed`,left:e.x,top:e.y,width:24,height:24,borderRadius:`50%`,background:`#2563eb`,pointerEvents:`none`,transform:`translate(-50%, -50%)`}})}export{i as CursorCircle};
+//# sourceMappingURL=React-Cursor-Following-Circle-Cs4T_mas.js.map

@@ -1,0 +1,2 @@
+var e=[{id:`A`,start:9,end:10},{id:`B`,start:9.5,end:10.5},{id:`C`,start:11,end:12}];console.log(`Input`),console.log(e),console.log(`Output`),console.log(function(e){let t=[...e].sort((e,t)=>e.start-t.start),n=[];for(let e of t){let t=n.filter(t=>e.start<t.end&&e.end>t.start),r=new Set(t.map(e=>e.column)),i=0;for(;r.has(i);)i++;n.push({...e,column:i,columns:1})}for(let e of n){let t=n.filter(t=>e.start<t.end&&e.end>t.start);e.columns=Math.max(...t.map(e=>e.column))+1}return n}(e));
+//# sourceMappingURL=Calendar-Overlapping-Events-Layout-C29qvfN_.js.map

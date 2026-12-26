@@ -1,0 +1,2 @@
+import{n as e,t}from"./jsx-runtime-DR-AhB23.js";var n=e(),r=t(),i=[`Sunrise`,`Forest`,`Ocean`];function a(){let[e,t]=n.useState(0);return r.jsxs(`section`,{children:[r.jsx(`p`,{children:i[e]}),r.jsx(`button`,{type:`button`,onClick:()=>t(e=>(e+i.length-1)%i.length),children:`Prev`}),r.jsx(`button`,{type:`button`,onClick:()=>t(e=>(e+1)%i.length),children:`Next`})]})}export{a as Carousel};
+//# sourceMappingURL=React-Multi-Duration-Image-Carousel-CdTyyOsk.js.map

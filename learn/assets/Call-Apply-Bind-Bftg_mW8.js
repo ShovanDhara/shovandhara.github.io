@@ -1,0 +1,2 @@
+function e(e,t,...n){let r=Symbol(`fn`);t[r]=e;let i=t[r](...n);return delete t[r],i}var t={name:`Ada`};function n(e){return`${e}, ${this.name}`}console.log(`Input`),console.log({user:t,calls:[`Hi`,`Hello`,`Hey`]}),console.log(`Output`),console.log({call:e(n,t,`Hi`),apply:function(t,n,r=[]){return e(t,n,...r)}(n,t,[`Hello`]),bind:function(t,n,...r){return function(...i){return e(t,n,...r,...i)}}(n,t,`Hey`)()});
+//# sourceMappingURL=Call-Apply-Bind-Bftg_mW8.js.map

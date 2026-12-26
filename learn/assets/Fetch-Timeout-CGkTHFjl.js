@@ -1,0 +1,2 @@
+async function e(e,t){let n=new AbortController,r=setTimeout(()=>n.abort(),t);try{return await fetch(e,{signal:n.signal})}catch(e){throw e.name===`AbortError`?Error(`Timed out after ${t}ms`):e}finally{clearTimeout(r)}}var t={url:`https://httpbin.org/delay/0`,timeout:2e3};console.log(`Input`),console.log(t);try{let n=await e(t.url,t.timeout);console.log(`Output`),console.log({status:n.status})}catch(e){console.log(`Output`),console.log(e.message)}
+//# sourceMappingURL=Fetch-Timeout-CGkTHFjl.js.map

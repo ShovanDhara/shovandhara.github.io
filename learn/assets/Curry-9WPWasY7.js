@@ -1,0 +1,2 @@
+var e=function(e){return function t(...n){return n.length>=e.length?e(...n):(...e)=>t(...n,...e)}}((e,t,n)=>e+t+n);console.log(`Input`),console.log([`add(1)(2)(3)`,`add(1, 2)(3)`]),console.log(`Output`),console.log([e(1)(2)(3),e(1,2)(3)]);
+//# sourceMappingURL=Curry-9WPWasY7.js.map

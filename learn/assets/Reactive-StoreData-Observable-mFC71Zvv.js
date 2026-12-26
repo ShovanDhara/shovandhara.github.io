@@ -1,0 +1,2 @@
+var e=class{constructor(){this.data=new Map,this.listeners=new Map}set(e,t){this.data.set(e,t);for(let n of this.listeners.get(e)??[])n(t)}get(e){return this.data.get(e)}subscribe(e,t){let n=this.listeners.get(e)??[];n.push(t),this.listeners.set(e,n)}},t=[],n=new e;n.subscribe(`name`,e=>t.push(e)),n.set(`name`,`Ada`),n.set(`name`,`Lin`),console.log(`Input`),console.log([`Ada`,`Lin`]),console.log(`Output`),console.log(t);
+//# sourceMappingURL=Reactive-StoreData-Observable-mFC71Zvv.js.map

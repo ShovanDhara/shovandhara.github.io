@@ -1,0 +1,2 @@
+import{n as e,t}from"./jsx-runtime-DR-AhB23.js";var n=e(),r=t(),i={name:`src`,children:[{name:`App.tsx`},{name:`components`,children:[{name:`Button.tsx`},{name:`Tabs.tsx`}]}]};function a({node:e}){let[t,i]=n.useState(!0),o=!!e.children;return r.jsxs(`div`,{style:{marginLeft:12},children:[r.jsxs(`button`,{type:`button`,onClick:()=>o&&i(e=>!e),children:[o?t?`📂`:`📁`:`📄`,` `,e.name]}),o&&t?e.children.map(e=>r.jsx(a,{node:e},e.name)):null]})}function o(){return r.jsx(a,{node:i})}export{o as FileExplorer};
+//# sourceMappingURL=React-File-Explorer-Tree-DH3wDzpq.js.map

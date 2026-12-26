@@ -1,0 +1,2 @@
+function e(t,n){if(Array.isArray(t))return t.map(t=>e(t,n)).filter(e=>e!==void 0);if(t&&typeof t==`object`){let r={};for(let[i,a]of Object.entries(t)){let t=e(a,n);t!==void 0&&(r[i]=t)}return Object.keys(r).length?r:void 0}return n(t)?t:void 0}var t={a:1,b:{c:2,d:0}};console.log(`Input`),console.log(t),console.log(`Output`),console.log(e(t,e=>e>1));
+//# sourceMappingURL=Recursive-Object-Filter-D2s7bX04.js.map

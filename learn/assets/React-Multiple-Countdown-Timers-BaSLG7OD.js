@@ -1,0 +1,2 @@
+import{n as e,t}from"./jsx-runtime-DR-AhB23.js";var n=e(),r=t();function i(){let[e,t]=n.useState([]);return n.useEffect(()=>{let e=setInterval(()=>{t(e=>e.map(e=>({...e,left:Math.max(0,e.left-1)})))},1e3);return()=>clearInterval(e)},[]),r.jsxs(`section`,{children:[r.jsx(`button`,{type:`button`,onClick:function(){t(e=>[...e,{id:Date.now(),left:5}])},children:`Add 5s timer`}),r.jsx(`ul`,{children:e.map(e=>r.jsxs(`li`,{children:[e.left,`s`]},e.id))})]})}export{i as Timers};
+//# sourceMappingURL=React-Multiple-Countdown-Timers-BaSLG7OD.js.map

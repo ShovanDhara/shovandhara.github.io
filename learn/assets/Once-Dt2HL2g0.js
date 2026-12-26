@@ -1,0 +1,2 @@
+var e=function(e){let t=!1,n;return function(...r){return t||(t=!0,n=e.apply(this,r)),n}}(e=>`ready:${e}`);console.log(`Input`),console.log([`app`,`app`]),console.log(`Output`),console.log([e(`app`),e(`app`)]);
+//# sourceMappingURL=Once-Dt2HL2g0.js.map

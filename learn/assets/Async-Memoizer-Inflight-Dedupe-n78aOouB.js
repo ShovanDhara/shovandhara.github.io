@@ -1,0 +1,2 @@
+var e=0,t=function(e){let t=new Map;return function(...n){let r=JSON.stringify(n);if(t.has(r))return t.get(r);let i=e(...n);return t.set(r,i),i}}(async t=>(e+=1,{id:t,name:`Ada`}));console.log(`Input`),console.log([1,1]),console.log(`Output`),console.log({first:await t(1),second:await t(1),fetches:e});
+//# sourceMappingURL=Async-Memoizer-Inflight-Dedupe-n78aOouB.js.map

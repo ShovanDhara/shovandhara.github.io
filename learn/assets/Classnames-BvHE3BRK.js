@@ -1,0 +1,2 @@
+function e(...t){let n=[];for(let r of t)if(r){if(typeof r==`string`)n.push(r);else if(Array.isArray(r))n.push(e(...r));else if(typeof r==`object`)for(let[e,t]of Object.entries(r))t&&n.push(e)}return n.filter(Boolean).join(` `)}var t=[[`btn`,`primary`],[`btn`,{active:!0,hidden:!1}],[[`btn`,[`lg`]],null,`wide`]];console.log(`Input`),console.log(t),console.log(`Output`),console.log(t.map(t=>e(...t)));
+//# sourceMappingURL=Classnames-BvHE3BRK.js.map

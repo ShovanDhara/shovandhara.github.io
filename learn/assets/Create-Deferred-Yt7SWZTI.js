@@ -1,0 +1,2 @@
+var e=function(){let e,t;return{promise:new Promise((n,r)=>{e=n,t=r}),resolve:e,reject:t}}();e.resolve(`ready`),console.log(`Input`),console.log(`resolve("ready")`),console.log(`Output`),console.log(await e.promise);
+//# sourceMappingURL=Create-Deferred-Yt7SWZTI.js.map

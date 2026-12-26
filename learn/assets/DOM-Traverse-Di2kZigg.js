@@ -1,0 +1,2 @@
+function e(t,n){n(t);for(let r of t.children)e(r,n)}var t=`<section><p>a</p><p>b</p></section><span>c</span>`,n=document.createElement(`div`);n.innerHTML=t;var r=[],i=[];e(n,e=>r.push(e.tagName)),function(e,t){let n=[e];for(;n.length;){let e=n.shift();t(e),n.push(...e.children)}}(n,e=>i.push(e.tagName)),console.log(`Input`),console.log(t),console.log(`Output`),console.log({dfs:r,bfs:i});
+//# sourceMappingURL=DOM-Traverse-Di2kZigg.js.map

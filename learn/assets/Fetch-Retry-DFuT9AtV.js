@@ -1,0 +1,2 @@
+function e(e){return new Promise(t=>setTimeout(t,e))}async function t(t,n=3){let r;for(let i=0;i<=n;i++)try{let e=await fetch(t);if(!e.ok)throw Error(`HTTP ${e.status}`);return e}catch(t){r=t,i<n&&await e(50*2**i)}throw r}var n={url:`https://httpbin.org/status/200`,retries:2};console.log(`Input`),console.log(n);try{let e=await t(n.url,n.retries);console.log(`Output`),console.log({status:e.status})}catch(e){console.log(`Output`),console.log(e.message)}
+//# sourceMappingURL=Fetch-Retry-DFuT9AtV.js.map

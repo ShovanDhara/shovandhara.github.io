@@ -1,0 +1,2 @@
+import{n as e,t}from"./jsx-runtime-DR-AhB23.js";var n=e(),r=t(),i=[{id:`overview`,label:`Overview`,body:`This is the overview.`},{id:`features`,label:`Features`,body:`This is the features panel.`},{id:`settings`,label:`Settings`,body:`This is settings.`}];function a(){let[e,t]=n.useState(`overview`),a=i.find(t=>t.id===e);return r.jsxs(`section`,{children:[r.jsx(`div`,{children:i.map(e=>r.jsx(`button`,{type:`button`,onClick:()=>t(e.id),children:e.label},e.id))}),r.jsx(`p`,{children:a?.body})]})}export{a as Tabs};
+//# sourceMappingURL=React-Tabs-CnmjhWoi.js.map
