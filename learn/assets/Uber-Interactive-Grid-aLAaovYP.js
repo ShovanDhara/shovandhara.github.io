@@ -100,7 +100,6 @@ export default function UberInteractiveGrid() {
             <button
               key={index}
               type="button"
-              className={activeCells.includes(index) ? 'cell active' : 'cell'}
               disabled={isDeactivating}
               onClick={() => handleCellClick(index)}
               style={{
@@ -148,4 +147,4 @@ export default function UberInteractiveGrid() {
   );
 }
 `;export{e as default};
-//# sourceMappingURL=Uber-Interactive-Grid-B4YR3WlF.js.map
+//# sourceMappingURL=Uber-Interactive-Grid-aLAaovYP.js.map
