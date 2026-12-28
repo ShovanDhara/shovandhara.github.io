@@ -1,2 +1,0 @@
-var e=[{id:3,name:`Lin`},{id:1,name:null},{id:2,name:`Ada`}];console.log(`Input`),console.log(e),console.log(`Output`),console.log(function(e){return[...e].sort((e,t)=>{let n=!e.name;return n===!t.name?e.id-t.id:n?1:-1})}(e));
-//# sourceMappingURL=Sort-Users-By-Id-Null-Names-Last-BYU5T1aB.js.map

@@ -1,0 +1,2 @@
+function e(e){let t=1/0,n=0;for(let r of e){t=Math.min(t,r);let e=r-t;n=Math.max(n,e)}return n}function t(e){let t=1/0,n=0,r=0;for(let i=0;i<e.length;i+=1){t=Math.min(t,e[i]);let a=e[i]-t;a>n&&(n=a,r=i)}return n===0?0:r+1}var n=[6,8,1,2,30,19];console.log(`Input`),console.log(n),console.log(`Maximum Profit`),console.log(e(n)),console.log(`Profit Made On Day`),console.log(t(n));export{e as maxProfit,t as maxProfitDay};
+//# sourceMappingURL=Best-Time-To-Buy-And-Sell-Stock-D-Pvs5ID.js.map
